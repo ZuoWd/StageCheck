@@ -31,9 +31,16 @@ workflows:
 
       - name: Increment build number
         script: |
-          cd "$CM_BUILD_DIR/StageCheck"
-          # 首次上传时 App Store Connect 里还没有 build，回退为 0
-          LATEST_BUILD_NUMBER=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
+          cd "$CM_BUILD_DIR/QXQ"
+
+          echo "当前目录：$(pwd)"
+          echo "检查 Xcode 项目："
+          ls -la QXQ.xcodeproj
+
+          LATEST_BUILD_NUMBER=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
+
+          echo "Latest TestFlight build: $LATEST_BUILD_NUMBER"
+
           agvtool new-version -all $((LATEST_BUILD_NUMBER + 1))
 
       - name: Build ipa for distribution
