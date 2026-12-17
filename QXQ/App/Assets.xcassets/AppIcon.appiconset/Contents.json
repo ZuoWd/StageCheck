@@ -1,0 +1,14 @@
+{
+  "images" : [
+    {
+      "filename" : "0f089041-2435-41b4-af9e-d4b848be3286.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

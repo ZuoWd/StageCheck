@@ -1,0 +1,430 @@
+/*
+  InfoPlist.strings
+  WildFireChat
+
+  Created by Heavyrain.lee on 2019/9/16.
+  Copyright © 2019 WildFireChat. All rights reserved.
+*/
+"CFBundleName"="QXQ";
+"CFBundleDisplayName"="QXQ";
+"Message"="Message";
+"Contact"="Contact";
+"Community"="Community";
+"Work"="Work";
+"Discover"="Disconver";
+"Settings"="Settings";
+"Chatroom"="Chatroom";
+"DevDocs"="Develope Book";
+"Conference"="Conference";
+"AccountSafety"="Account and Safety";
+"MessageNotification"="Message notification";
+"ChangePassword"="Change password";
+"PrivacySetting"="Privacy setting";
+"Theme"="Theme";
+"CurrentVersion"="Current version";
+"HelpFeedback"="Help feedback";
+"AboutWFChat"="About QXQ";
+"ShareWFChat"="Share QXQ";
+"UserAgreement"="User agreement";
+"PrivacyPolicy"="Privacy policy";
+"Complain"="Complain";
+"Blacklist"="Black list";
+"Quit"="Quit";
+"Logout"="Logout";
+"DestroyAccount"="Destroy account";
+"Moments"="Moments";
+"Me"="Me";
+"Robot"="Robot";
+"Channel"="Channel";
+"Favorite"="Favorite";
+"File"="File";
+"Diagnose"="Diagnose";
+"MsgReceipt"="Msg receipt";
+"Cancel"="Cancel";
+"Cancelled"="Cancelled";
+"MyFarovrites"="Favrovrites";
+
+// 0304 开始加入英文版
+"Tel"="Tel";
+"E-mail"="E-mail";
+"MobileNumber"="Mobile number";
+"MobileNumbers"="Mobile number";
+"PleaseEnter"="Please enter";
+"Password"="Password";
+"Code"="Code";
+"VerificationCode"="Verification code";
+"ObtainCode"="Obtain code";
+"Next"="Next";
+"SetLoginPassword"="Set login password";
+"TheTwoPasswordsDoNotMatch"="The two passwords do not match";
+"SignIn"="Sign in";
+"CustomerService"="Customer service";
+"CodeLogin"="Code login";
+"PasswordLogin"="Password login";
+"ForgotPassword"="Forgot password";
+"SignUp"="Sign up";
+"UserAgreement"="User Agreement";
+"PrivacyPolicy"="Privacy Policy";
+
+// 一般通用
+"Loading"="Loading...";
+"LoadFailure"="Load failure";
+"Uploading"="Uploading...";
+"OperationInProgress"="Operation in progress...";
+"SuccessfulOperation"="Successful operation";
+"OperationFailure"="Operation failure";
+"PleaseEnter"="Please enter ";
+"Send"="Send";
+"SentSuccessfully"="Sent successfully";
+"SendFailure"="Send failure";
+"Submit"="Submit";
+"Confirm"="Confirm";
+"OK"="OK";
+"SaveSuccessfully"="Save successfully";
+"SaveFailure"="Save failure";
+"Save"="Save";
+"iGotIt"="i Got it";
+"Delete"="Delete";
+"Deleted"="Deleted";
+"DeleteFailed"="Delete failed";
+"Updating"="Updating...";
+"UpdateDone"="Update done";
+"UpdateFailure"="Update failure";
+"AlertButton"= "OK";
+"Deleting"="Deleting...";
+
+"InTheRequest"="In the request...";
+
+
+
+// 个人中心
+
+"NotificationSetting"="Notification setting";
+"ChatSetting"="Chat setting";
+"SecuritySetting"="Security setting";
+
+"register_setavatar_title"="Welcome to QXQ";
+"register_setavatar_tip"="Please select your profile picture";
+"register_setavatar_nickname_title"="Nickname";
+"register_setavatar_nickname_placehold"="Please enter your user nickname";
+"register_setavatar_nickname_tip"="Please set 4-15 characters. It can only be modified once within 7 days.";
+"register_setavatar_nickname_tip_msg"="Please set 4-15 characters";
+"register_setavatar_done_btn"="Done";
+
+// 通用设置
+"Universal"="Universal";
+"Language"="Language";
+"Appearance"="Appearance";
+"FontSize"="Font size";
+"OfficialWebsite"="Official website";
+"UseHelp"="Use help";
+"Feedback"="Feedback";
+"About"="About";
+"DataCleaning"="Data cleaning";
+"Logout"="Logout";
+"FollowingSystemLanguage"="Following system language";
+"CurrentVersion"="Current version";
+"NoNewVersionAvailable"="No new version available";
+"NotSet"="Not set";
+"AlreadySet"="Already set";
+"NotYetBound"="Not yet bound";
+"Binding"="Binding";
+"LoginPassword"="Login password";
+"Equipment"="Equipment";
+"SafetyLock"="Safety lock";
+"ClearCache"="Clear cache";
+"ClearAccount"="Clear account";
+"DeactivateAccount"="Deactivate account";
+"SetPassword"="Set password";
+"InValidation"="In validation...";
+"EnterLoginPassword"="Enter your login password";
+"EnterLoginPasswordAgain"="Enter your login password again";
+"ModityLoginPassword"="Modify the login password";
+"MobileNumberVerification"="Mobile number verification";
+"EmailVerification"="Email verification";
+"LoginPasswordVerification"="Login password verification";
+"SetPhoneNumber"="Set the phone number";
+"ModifyMobilePhone"="Modify mobile phone";
+"ModifyEmail"="Modify email";
+"SetEmail"="Set email";
+"Backstage"="Backstage";
+"Reacquire"="Reacquire";
+"CurrentDevice"="Current device";
+"LastOnlineTime"="Last online time";
+"IPAddress"="IP address";
+"Details"="Details";
+"UploadFailure"="Upload failure";
+"OFFICIAL_WEBSITE"="https://qxq.im/en/index.html";
+"Email"="Email";
+// TabBar
+"Message"="Message";
+"Contacts"="Contacts";
+"Call"="Call";
+"Mine"="Mine";
+
+// 首页
+"All"="All";
+"Alls"="All";
+"Unanswered"="Unanswered";
+"MarkAsRead"="Mark as read";
+"Search"="Search";
+"NotConnect"="Not connect";
+"Connecting"="Connecting...";
+"Synching"="Synching...";
+"Group"="Group";
+"Information"="Information";
+"MarkAsUnread"="Mark as unread";
+"MarkAsRead"="Mark as read";
+"Pinned"="Pinned";
+"Unpinned"="Unpinned";
+"GroupMember"="Group member";
+"GroupAvatar"="Group avatar";
+"GroupName"="Group name";
+"Album"="Album";
+"Scanning"="Scanning";
+"Tips"="Tips";
+"UpdateNow"="Update now";
+"SendBusinessCard"="Send business card";
+"GroupNotifications"="Group notifications";
+"Agreed"="Agreed";
+"Agree"="Agree";
+"Expired"="Expired";
+"Rejected"="Rejected";
+"Reject"="Reject";
+"Invite"="Invite";
+"Male"="Male";
+"Female"="Female";
+"Other"="Other";
+"Birthday"="Birthday";
+"Jan"="Jan.";
+"Feb"="Feb.";
+"Mar"="Mar.";
+"Apr"="Apr.";
+"May"="May.";
+"Jun"="Jun.";
+"Jul"="Jul.";
+"Aug"="Aug.";
+"Sept"="Sept.";
+"Oct"="Oct.";
+"Nov"="Nov.";
+"Dec"="Dec.";
+"Year"="yr.";
+"Day"="d";
+"Notperfect"="Not perfect";
+
+// 通话
+"NewCall"="New call";
+"CallDuration"="Call duration";
+
+// 通讯录
+"Owner"="Owner";
+"Biaoqian_addMember_title"="Select Friends";
+"Biaoqian_addMember_search"="Search";
+"Biaoqian_add"="Add";
+"Biaoqian_addMember_import_group"="Import Friends from Group Chats";
+"Biaoqian_addMember_import_tag"="Import Friends from Tags";
+"Biaoqian_addMember_todo_message"="%@ is not available yet";
+"Biaoqian_addMember_success"="Added successfully";
+"Biaoqian_removeMember_title"="Select Members to Remove";
+"Biaoqian_member_remove"="Remove";
+"Biaoqian_removeMember_action"="Remove contacts from tag";
+"Biaoqian_removeMember_success"="Removed successfully";
+"Biaoqian_create_button"="Create";
+"Biaoqian_manage_button"="Manage";
+"Biaoqian_done_button"="Done";
+"Biaoqian_delete_button"="Delete";
+"Biaoqian_untagged_friends"="Friends Without Tags";
+"Biaoqian_batch_set_button"="Batch Set";
+"Biaoqian_set_tag_button"="Set Tag";
+"Biaoqian_select_tag_title"="Set Tag";
+"Biaoqian_select_tag_search"="Select or search tags";
+"Biaoqian_all_tags"="All Tags";
+"Biaoqian_create_tag_short"="+ Create Tag";
+"Biaoqian_set_tag_success"="Set successfully";
+"Biaoqian_manage_title"="Manage Tags";
+"Biaoqian_selected_count"="Selected %lu";
+"Biaoqian_move_button"="Move";
+"Biaoqian_member_remove"="Remove";
+
+"Online"="online";
+"Offline"="offline";
+"JustOffTheLine"="Just off the line";
+"NumberOfContacts"="contact(s)";
+"@All"="@All ";
+"CreateChannel"="Create channel";
+"NewFriend"="New friend";
+"StarFriends"="☆ Star friends";
+"Clear"="Clear";
+"GroupChat"="Group chat";
+"Gender"="Gender";
+"PersonalSignature"="Personal signature";
+"Mute"="Mute";
+"Copy"="Copy";
+"CopySuccessfully"="Copy successfully";
+"Unrealized"="Unrealized...";
+"JoinTheBlacklist"="Join the blacklist";
+"Biaoqian"="Tag";
+"Biaoqian_emptyInfo"="You can find and manage your contacts more easily using tags.";
+"Biaoqian_add"="Add";
+"Biaoqian_create"="Create a new tag";
+"Biaoqian_create_placehod"="Tag Name";
+"Biaoqian_create_done"="Done";
+"Biaoqian_create_rename"="Change tag name";
+"Biaoqian_delete"="Delete tag";
+"Biaoqian_delete_info"="Deleting a tag will not delete the contacts associated with that tag.";
+"Biaoqian_detail_empty"="The current tag has no members.";
+
+// 消息
+"GroupAnnouncement"="Group announcement";
+"Close"="Close";
+"JoinChatroom"="Join chatroom...";
+"JoinChatroomFailure"="Join chatroom failure";
+"User"="User";
+"Forwarding"="Forwarding";
+"ForwardingOneByOne"="Forwarding one by one";
+"MergeForward"="Merge forward";
+"NetworkError"="Network error";
+"OpenTheLink"="Open the link";
+"Calls"="Call";
+"MessageDoesntExist"="The message doesn't exist!";
+"Warning"="Warning";
+"Recall"="Recall";
+"Recalling"="Recalling...";
+"RecallFailure"="Recall failure!";
+"Complain"="Complain";
+"MultiSelect"="Multi select";
+"Quote"="Quote";
+"Favorite"="Favorite";
+"ConfirmDelete"="Confirm delete";
+"DeleteLocalMsg"="Only delete local message";
+"DeleteRemoteMsg"="Delete remote message also";
+"ChannelDesc"="Channel description";
+"ConversationDetail"="Conversation detail";
+"Etc"="Etc";
+"ClearChatHistory"="Clear chat history";
+"GroupManage"="Group manage";
+"ManagerSetting"="Manager setting";
+"Add"="Add";
+"GroupOwner"="Group owner";
+"Manager"="Group owner";
+"Remove"="Remove";
+"Removed"="Removed";
+"BeenAddedAllMembers"="All members have been added";
+"PhoneNumberHint"="We guess %@ is a phonenumber";
+"CopyNumber"="Copy number";
+"GroupChatMember"="Group chat member";
+"ModifyGroupData"="Modify group data";
+"CauseOfComplaint"="Cause of complaint";
+"ComplaintDescA"="Publish unwanted information such as solicitation and advertisement";
+"ComplaintDescB"="Harassment, attacks, and other behaviors towards me";
+"ComplaintDescC"="Other violations";
+"ViolationDescription"="Violation description";
+"RelatedScreenshots"="Related screenshots";
+"Media"="Media";
+"File"="File";
+"FindChatHistory"="Find chat history";
+"StartChat"="Start chat";
+"AppCustomerService"="Customer service";
+
+
+// 0722
+"AccountSetting"="Account setting";
+"OtherSetting"="Other setting";
+"LegalStatement"="LegalStatement";
+
+"MyWallet"="My wallet";
+"MyCheckIn"="Check In";
+"Record_save_time_title"="Select retention time";
+"Record_save_time_seven"="7 days";
+"Record_save_time_thirty"="30 days";
+"Record_save_time_alert_title"="Tips";
+"Record_save_time_alert_info"="Chat history will be automatically deleted after the retention period expires. Do you want to continue?";
+"Delete_all_message_alert_info"="The chat history will be completely deleted. Do you want to continue?";
+
+
+"SendTo"="Send to";
+"SelectFriend"="Select friend";
+"SelectGroupChat"="Select group";
+"ForwardSuccess"="Forward success";
+"ForwardFailure"="Forward failure";
+"PinnedImage"="Pinned picture";
+"PinnedImageLook"="Look";
+"MemberAccess"="Member permissions";
+"MemberAccessTitle"="Group member permissions";
+"MemberAccessLabel"="Allow regular members to initiate temporary sessions";
+
+"JoinGroupPermission"="Join group permission";
+"Free2Join"="Free to join";
+"MemberInviteOnly"="Only member invite";
+"ManagerInviteOnly"="Only manager invite";
+"GroupCanbeSearchTitle"="Search type";
+"GroupCanbeSearch"="Group can be searched";
+"GroupCannotSearch"="Group can not be searched";
+"GroupHistoryMessageAviable"="Group history message aviable";
+"GroupHistoryMessageNotAviable"="Group history message not aviable";
+"GroupVisiable"="Group history message";
+"GroupAccessManagerTitle"="Group management permissions";
+"GroupAccessManagerVercode"="Receive group verification";
+"GroupAccessManagerPublishMsg"="Publish announcement";
+"GroupAccessManagerSetOther"="Set up other administrators";
+"GroupAccessManagerAddMemberFriend"="Allow adding other group members as friends";
+"GroupAccessManagerSetManager"="Set as administrator";
+"GroupAccessManagerRemoveManager"="Remove administrator";
+"GroupAccessManagerInsufficientPermissions"="Insufficient permissions";
+"Biaoqian_import_tag_picker_title"="Select Tag";
+"Biaoqian_import_button"="Import";
+"Biaoqian_import_group_picker_title"="Select Group";
+"Biaoqian_import_friend_button"="Import Friends";
+"Biaoqian_group_friend_count"="(%lu friends)";
+"Biaoqian_select_all"="Select All";
+
+"ChatSendFailedDeleted" = "You have been deleted by the other party and cannot send messages";
+"ChatSendFailedBlocked" = "You have been blocked by the other party and cannot send messages";
+// AI
+"AI_Tips"="Tips";
+"AI_OK"="OK";
+"AI_UrlEmpty"="AI address is empty";
+"AI_UrlInvalid"="Invalid AI address";
+"AI_UrlLoadFailed"="Failed to get AI address";
+
+// Community
+"Community_NoContent"="No content";
+"Community_DeleteArticleTitle"="Delete article";
+"Community_DeleteArticleMessage"="Are you sure you want to delete this article?";
+"Community_DeleteMomentTitle"="Delete this post?";
+"Community_Cancel"="Cancel";
+"Community_Delete"="Delete";
+"Community_DeleteFailed"="Delete failed";
+
+// Community Publish
+"CommunityPublish_Cancel"="Cancel";
+"CommunityPublish_Publish"="Publish";
+"CommunityPublish_UploadCover"="Upload cover";
+"CommunityPublish_TitlePlaceholder"="Tap to enter title";
+"CommunityPublish_SummaryPlaceholder"="Say something...";
+"CommunityPublish_LinkNamePlaceholder"="Tap to edit link name";
+"CommunityPublish_LinkUrlPlaceholder"="Enter web address";
+"CommunityPublish_AddLink"="Add link";
+"CommunityPublish_MaxSectionsTip"="Add up to 3 image-text sections";
+"CommunityPublish_TakePhoto"="Take Photo";
+"CommunityPublish_ChooseFromAlbum"="Choose from Album";
+"CommunityPublish_ImageProcessFailed"="Image processing failed";
+"CommunityPublish_ImageUploadFailed"="Image upload failed";
+"CommunityPublish_PublishFailed"="Publish failed";
+"CommunityPublish_Publishing"="Publishing...";
+"CommunityPublish_Update"="Update";
+
+// Community Detail
+"CommunityDetail_Update"="Update";
+"CommunityDetail_ReadCount"="%@ views";
+"CommunityDetail_OpenLink"="Open link";
+"ForwardSelectLimit"="You can forward to at most %d friends at a time";
+"ForwardRemainingCount"="%d friends left to forward";
+"ForwardGroupSelectLimit"="You can forward to at most %d groups at a time";
+"ForwardGroupRemainingCount"="%d groups left to forward";
+"ForwardGroupMuted"="You are muted in this group and cannot forward to it";
+"ForwardPartialFailed"="Forwarded. %d recipients failed";
+"FriendRequestReceivedTip"="New friend request. Tap to view";
+
+"ForwardTagLimitPicked"="You can forward to at most %d people at a time. %d selected this time";
+"ForwardTagAllForwarded"="Everyone in this tag has already received it";

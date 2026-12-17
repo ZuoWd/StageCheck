@@ -1,0 +1,4 @@
+sentry-cocoa 9.30.2 (Sentry-Dynamic.xcframework, iOS device + simulator slices only).
+Source: https://github.com/getsentry/sentry-cocoa/releases/tag/9.30.2
+Original zip SHA-256: 95b6859ed838b78953d1351feb4dc0df3e7809aa497376487553bc36f1365ed5
+License: MIT
