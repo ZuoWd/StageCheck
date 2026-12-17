@@ -1,13 +1,12 @@
+
 workflows:
   ios-native-quick-start:
     name: StageCheck
-
     max_build_duration: 120
-
     instance_type: mac_mini_m2
 
     integrations:
-      # 必须与 Codemagic Team settings 里 App Store Connect API Key 的名称一致
+      # 必须与 Codemagic Team settings 里的 API Key 名称一致
       app_store_connect: StageCheck
 
     environment:
@@ -16,9 +15,9 @@ workflows:
         bundle_identifier: com.StageCheck.cn
 
       vars:
-        # 项目没有使用 CocoaPods，直接使用 .xcodeproj（不存在 .xcworkspace）
+        # Xcode 工程路径
         XCODE_PROJECT: "QXQ/QXQ.xcodeproj"
-        XCODE_SCHEME: "QXQ"
+        XCODE_SCHEME: "WildFireChat"
         APP_STORE_APPLE_ID: 6838846719
 
       # 项目 objectVersion = 110，需要 Xcode 27 及以上
@@ -43,6 +42,19 @@ workflows:
 
           agvtool new-version -all $((LATEST_BUILD_NUMBER + 1))
 
+      - name: Fix iOS Deployment Target
+        script: |
+          cd "$CM_BUILD_DIR/QXQ"
+
+          echo "修复前的 iOS Deployment Target："
+          grep -n "IPHONEOS_DEPLOYMENT_TARGET" QXQ.xcodeproj/project.pbxproj
+
+          # 将 iOS 14.0 最低部署版本调整为 iOS 15.0
+          sed -i '' 's/IPHONEOS_DEPLOYMENT_TARGET = 14.0;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/g' QXQ.xcodeproj/project.pbxproj
+
+          echo "修复后的 iOS Deployment Target："
+          grep -n "IPHONEOS_DEPLOYMENT_TARGET" QXQ.xcodeproj/project.pbxproj
+
       - name: Build ipa for distribution
         script: |
           xcode-project build-ipa \
@@ -65,6 +77,6 @@ workflows:
 
       app_store_connect:
         auth: integration
-        # 只上传 ipa 到 App Store Connect / TestFlight，不自动提交任何审核
+        # 不自动提交 App Store 审核
         submit_to_testflight: false
         submit_to_app_store: false
