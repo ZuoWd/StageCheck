@@ -17,6 +17,10 @@ extern NSString * const kGroupNotificationPendingChanged;
 
 @property (strong, nonatomic) UIWindow *window;
 
+/// Scene 连接后调用，完成原有 didFinishLaunching 中的启动逻辑（只执行一次）。
+- (BOOL)qxq_startApplicationWithLaunchOptions:(NSDictionary *)launchOptions;
+- (BOOL)application:(UIApplication *)application handleOpenURL:(NSURL *)url;
+
 - (NSInteger)updateBadgeNumber;
 /// 后台线程查询未读数，主线程更新 App 角标后回调（不阻塞主线程）。
 - (void)updateBadgeNumberAsync:(void (^)(NSInteger count))completion;

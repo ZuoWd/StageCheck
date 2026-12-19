@@ -188,6 +188,14 @@ static QXQInAppBanner *sQXQCurrentBanner;
 
 @implementation AppDelegate
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    // UIScene 生命周期下，此时 window 还没有创建，启动逻辑放到 QXQSceneDelegate 中执行。
+    return YES;
+}
+
+- (BOOL)qxq_startApplicationWithLaunchOptions:(NSDictionary *)launchOptions {
+    if (self.applicationCoordinator) {
+        return YES;
+    }
     _isChinese = [CommonHelper.main isChinese];
     QXQRootRouter *rootRouter = [[QXQRootRouter alloc] initWithWindow:self.window];
     self.applicationCoordinator = [[QXQApplicationCoordinator alloc]
@@ -198,7 +206,7 @@ static QXQInAppBanner *sQXQCurrentBanner;
          deepLinkRouter:[QXQDeepLinkRouter new]
   shareDataSynchronizer:[QXQShareDataSynchronizer new]
         pushTokenBinder:[QXQPushTokenBinder new]];
-    return [self.applicationCoordinator startWithApplication:application launchOptions:launchOptions];
+    return [self.applicationCoordinator startWithApplication:UIApplication.sharedApplication launchOptions:launchOptions];
 }
 
 - (void)prepareApplicationEnvironment {
@@ -1345,4 +1353,49 @@ static QXQInAppBanner *sQXQCurrentBanner;
     NSLog(@"on ptt user %@ speak %d", userId, amplitude);
 }
 #endif
+@end
+
+#pragma mark - UIScene 生命周期
+
+@interface QXQSceneDelegate : UIResponder <UIWindowSceneDelegate>
+@property (strong, nonatomic) UIWindow *window;
+@end
+
+@implementation QXQSceneDelegate
+
+- (AppDelegate *)appDelegate {
+    id delegate = UIApplication.sharedApplication.delegate;
+    return [delegate isKindOfClass:[AppDelegate class]] ? delegate : nil;
+}
+
+- (void)scene:(UIScene *)scene willConnectToSession:(UISceneSession *)session options:(UISceneConnectionOptions *)connectionOptions {
+    if (![scene isKindOfClass:[UIWindowScene class]]) return;
+    AppDelegate *app = self.appDelegate;
+    if (!self.window) {
+        self.window = [[UIWindow alloc] initWithWindowScene:(UIWindowScene *)scene];
+    }
+    app.window = self.window;
+    [app qxq_startApplicationWithLaunchOptions:nil];
+    [self.window makeKeyAndVisible];
+    for (UIOpenURLContext *context in connectionOptions.URLContexts) {
+        [app application:UIApplication.sharedApplication handleOpenURL:context.URL];
+    }
+}
+
+- (void)sceneDidBecomeActive:(UIScene *)scene {
+    [self.appDelegate applicationDidBecomeActive:UIApplication.sharedApplication];
+}
+
+- (void)sceneWillResignActive:(UIScene *)scene {
+    [self.appDelegate applicationWillResignActive:UIApplication.sharedApplication];
+}
+
+- (void)sceneWillEnterForeground:(UIScene *)scene {
+    [self.appDelegate applicationWillEnterForeground:UIApplication.sharedApplication];
+}
+
+- (void)sceneDidEnterBackground:(UIScene *)scene {
+    [self.appDelegate applicationDidEnterBackground:UIApplication.sharedApplication];
+}
+
 @end

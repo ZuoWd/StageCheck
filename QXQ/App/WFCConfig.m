@@ -41,7 +41,8 @@ BOOL QXQUsesTestEnvironment(void) {
 }
 
 #pragma mark - 备用线路（2026-12-03，规则同 PC BackupLineService / BackupLineState）
-// 线路是「API + WS」一对。优先级：上次连接成功的线路 > 运行时拉到的 backupDomains（存 UserDefaults）> 内置入口。按 API 去重。
+// 线路是「API + WS」一对。优先级：内置入口（主线路）> 上次连接成功的线路 > 运行时拉到的 backupDomains（存 UserDefaults）。按 API 去重。
+// 2026-12-20 改为内置主线路排第一（原来运行时线路/上次成功线路排在主线路前面，测试服 backupDomains 第一条是坏域名时会先用它）。
 // HTTP（网络不可达）或 WS（同一线路连续重连 3 次）失败时两侧一起切到下一条；
 // 已经是最后一条时不循环，2 分钟后回到第一条。拉到新线路表时也回到第一条。
 // global_config 的 result.version[0].backupDomains 是 JSON 字符串：{"routes":[{"api":"https://...","ws":"wss://.../"}]}
@@ -161,17 +162,24 @@ static NSString *QXQApplyLineWS(NSString *lineWS, NSString *current) {
     NSArray *runtime = [defaults arrayForKey:[QXQLineRoutesKeyFormat stringByAppendingString:env]];
     if ([runtime isKindOfClass:[NSArray class]]) [all addObjectsFromArray:runtime];
     NSString *builtin = QXQBuiltinAPI();
-    // 内置入口的 WS 未知：用当前登录 token 的主机。只有登录过才有，没有就只切 API。
-    NSString *ws = self.currentWSServer;
-    [all addObject:@{@"api": builtin, @"ws": ws ?: @""}];
+    NSString *builtinWS = nil;
     NSMutableArray *out = [NSMutableArray array];
     NSMutableSet *seen = [NSMutableSet set];
     for (NSDictionary *line in all) {
         NSString *api = QXQNormalizeAPI(line[@"api"]);
-        if (!api || [seen containsObject:api]) continue;
+        if (!api) continue;
+        if ([api isEqualToString:builtin]) {
+            // 同一主线路的条目只用来补配对的 WS 地址，取最靠前（最近连上 / 服务端配置）的。
+            if (!builtinWS) builtinWS = QXQNormalizeWS(line[@"ws"]);
+            continue;
+        }
+        if ([seen containsObject:api]) continue;
         [seen addObject:api];
         [out addObject:@{@"api": api, @"ws": QXQNormalizeWS(line[@"ws"]) ?: @""}];
     }
+    // 内置入口的 WS 未知：用当前登录 token 的主机。只有登录过才有，没有就只切 API。
+    if (!builtinWS.length) builtinWS = self.currentWSServer;
+    [out insertObject:@{@"api": builtin, @"ws": builtinWS ?: @""} atIndex:0];
     return out;
 }
 
